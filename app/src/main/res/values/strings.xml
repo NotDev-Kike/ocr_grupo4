@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ocr_grupo4</string>
+    <string name="btn_capture">Capturar imagen</string>
+    <string name="txt_placeholder">Texto detectado aparecerá aquí</string>
+</resources>
